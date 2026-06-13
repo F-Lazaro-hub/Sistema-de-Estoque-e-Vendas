@@ -1,0 +1,77 @@
+# Projeto 2 - Sistema de Estoque e Vendas
+
+## Objetivo
+Desenvolver uma aplicação web completa para controle de produtos, estoque e vendas, demonstrando conhecimentos em PHP, Laravel, SQL e JavaScript.
+
+## Funcionalidades Principais
+
+### Autenticação
+- Login e logout de usuários
+- Controle de acesso por perfil
+
+### Categorias
+- Cadastro de categorias
+- Edição e exclusão
+- Listagem com filtros
+
+### Produtos
+- Cadastro de produtos
+- Controle de estoque
+- Preço de venda
+- Soft Delete
+- Associação com categorias
+
+### Vendedores
+- Cadastro de vendedores
+- Edição e exclusão
+- Histórico de vendas
+
+### Vendas
+- Seleção do vendedor
+- Inclusão de múltiplos produtos na mesma venda
+- Cálculo automático do valor total
+- Baixa automática de estoque
+- Histórico de vendas
+
+### Dashboard
+- Total vendido por período
+- Produto mais vendido
+- Vendedor com melhor desempenho
+- Produtos com estoque baixo
+
+## Tecnologias Demonstradas
+
+### Laravel
+- Migrations
+- Eloquent ORM
+- Relacionamentos
+- Form Requests
+- API Resources
+- Soft Delete
+- Transactions
+
+### SQL
+- JOIN
+- GROUP BY
+- SUM
+- COUNT
+- Relatórios gerenciais
+
+### JavaScript
+- Cálculo dinâmico de totais
+- AJAX
+- Atualização de dados sem recarregar a página
+
+## Estrutura de Banco
+
+categorias
+produtos
+vendedores
+vendas
+venda_itens
+
+## Diferenciais
+- Documentação da API
+- Versionamento Git
+- Dashboard administrativo
+- Relatórios de desempenho
